@@ -10,9 +10,9 @@
     <link rel="icon" href="img/Game_controller_with_wire_Pinhead_icon.svg">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="css/custom.css" rel="stylesheet">
-    <script src="js/custom.js"></script>
+
 </head>   
-<body>
+<body class="bg-dark text-light">
     <header>
         <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary fixed-top">
             <div class="container">
@@ -30,7 +30,7 @@
                 </button>
                 <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                     <ul class="navbar-nav">
-                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>                        
+                        <li class="nav-item"><a class="nav-link" href="#project">Projects</a></li>                        
                         <li class="nav-item"><a class="nav-link" href="#playable">Playable</a></li>
                         <li class="nav-item"><a class="nav-link" href="#trailer">Trailer</a></li>
                         <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
@@ -41,24 +41,221 @@
             </div>
         </nav>
     </header>
-    <main>
-        <section id="project" class="my-5"></section>
+    
+    <main class="container">
+        <section id="hero" class="my-5">
+            <div id="heroCarousel" class="carousel slide shadow-lg rounded overflow-hidden border border-secondary"
+                data-bs-ride="carousel">
+                <div class="carousel-inner">
+ 
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <figure class="m-0 position-relative">
+                            <img src="https://picsum.photos/id/1067/1920/1080" class="d-block w-100 hero-carousel-img"
+                                alt="Project Neon: Eclipse - Screenshot">
+                            <figcaption
+                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
+                                <h2 class="fw-bold text-info">Urban Chaos</h2>
+                                <p class="lead text-light d-md-block">Lead Systems & Combat Designer — Built in Unreal
+                                    Engine 5.</p>
+                                <a href="#project-1" class="btn btn-info fw-bold me-2">Jump to Details</a>
+                            </figcaption>
+                        </figure>
+                    </div>
+ 
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <figure class="m-0 position-relative">
+                            <img src="https://picsum.photos/id/1015/1920/1080" class="d-block w-100 hero-carousel-img"
+                                alt="Aetheria: Fragmented - Screenshot">
+                            <figcaption
+                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
+                                <h2 class="fw-bold text-warning">UAP Encounter</h2>
+                                <p class="lead text-light d-md-block">Environmental Level Designer — Built in Unity 3D.
+                                </p>
+                                <a href="#project-2" class="btn btn-warning fw-bold me-2">Jump to Details</a>
+                            </figcaption>
+                        </figure>
+                    </div>
+                     
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <figure class="m-0 position-relative">
+                            <img src="https://picsum.photos/id/6/5000/3333" class="d-block w-100 hero-carousel-img"
+                                alt="Developer's desktop photo">
+                            <figcaption
+                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
+                                <h2 class="fw-bold text-danger">Arcade Classic Recreation</h2>
+                                <p class="lead text-light d-md-block">Playable 2D Breakout-type Arcade Game — Built with
+                                    Phaser.</p>
+                                <a href="#playable" class="btn btn-danger fw-bold me-2">Play in Browser</a>
+                            </figcaption>
+                        </figure>
+                    </div>
 
-        <section id="playable" class="my-5"></section>
+                </div>
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev text-light" type="button" data-bs-target="#heroCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            
+        </section>
 
-        <section id="trailer" class="my-5"></section>
+        <section id="project" class="my-5">
+            <h2 class="border-bottom border-secondary pb-2 mb-4">Featured Projects</h2>
+ 
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-md-6" id="project-1">
+                    <div class="card bg-dark text-white h-100 shadow-sm">
+                        <img src="https://picsum.photos/id/1067/800/450" class="card-img-top" alt="Project 1 Media">
+                        <div class="card-body">
+                            <h3 class="card-title text-info">Urban Chaos</h3>
+                            <p class="card-text text-secondary">Unreal Engine 5 | C++ & Blueprints | Team of 4</p>
+                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed core
+                                combat stamina loop, boss AI behavior trees, and spatial weapon hitboxes.</p>
+                            <ul>
+                                <li>Implemented dynamic enemy scaling system.</li>
+                                <li>Authored full Game Design Document (GDD).</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#" class="btn btn-outline-info btn-sm">GitHub Repo</a>
+                            <a href="#" class="btn btn-outline-light btn-sm">Download GDD (PDF)</a>
+                        </div>
+                    </div>
+                </div>
+ 
+            
 
-        <section id="skills" class="my-5"></section>
+                <!-- Project 2 -->
+                <div class="col-md-6" id="project-2">
+                    <div class="card bg-dark text-white h-100 shadow-sm">
+                        <img src="https://picsum.photos/id/1015/800/450" class="card-img-top" alt="Project 2 Media">
+                        <div class="card-body">
+                            <h3 class="card-title text-warning">UAP Encounter</h3>
+                            <p class="card-text text-secondary">Unity 3D | C# | Solo Project</p>
+                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Built a
+                                3-level atmospheric puzzle platformer focused on light and shadow manipulation
+                                mechanics.</p>
+                            <ul>
+                                <li>Designed level grayboxes and puzzle pacing.</li>
+                                <li>Created custom HLSL shader effects for light orbs.</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#" class="btn btn-outline-warning btn-sm">Post-Mortem</a>
+                            <a href="#" class="btn btn-outline-light btn-sm">Level Layout Specs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-        <section id="about" class="my-5"></section>
+        </section>
 
+        <section id="playable" class="my-5">
+             <h2 class="border-bottom border-secondary pb-2 mb-4">Playable Build</h2>
+            <div class="card bg-dark text-white shadow-lg p-3 border border-secondary">
+                <div class="card-body">
+                    <h3 class="card-title mb-2 text-info">Arcade Classic Recreation</h3>
+                    <p class="card-text text-secondary mb-3">
+                        Open-source version of the classic Breakout arcade hit built with Phaser.
+                    </p>
+                    <!-- Responsive Bootstrap Iframe Wrapper -->
+                    <div class="ratio ratio-4x3 rounded overflow-hidden border border-secondary arcade-bg">
+                        <!-- Mozilla / Phaser 3 Open Source Content Kit Demo -->
+                        <iframe src="https://end3r.github.io/Gamedev-Phaser-Content-Kit/demos/lesson16.html"
+                            title="Phaser Breakout Game Demo" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trailer" class="my-5">
+            <h2 class="border-bottom border-secondary pb-2 mb-4">Gameplay Trailer</h2>
+            <div class="card bg-dark text-white shadow-lg p-3 border border-secondary">
+                <div class="card-body">
+                    <h3 class="card-title mb-2 text-info">Minecraft Parkour Showcase</h3>
+                    <p class="card-text text-secondary mb-3">
+                        Creative Commons gameplay footage demonstration for video embedding workflows.
+                    </p>
+                    <div class="ratio ratio-16x9 rounded overflow-hidden border border-secondary">
+                        <iframe src="https://www.youtube.com/embed/ZCPt78a1eLc" title="Creative Commons Gameplay Demo"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="my-5">
+            <h2 class="border-bottom border-secondary pb-2 mb-4">Technical & Design Skills</h2>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="p-3 bg-dark rounded border border-secondary h-100">
+                        <h3 class="text-primary fs-5">Engines & Tools</h3>
+                        <p class="mb-0">Unreal Engine 5, Unity 3D, Godot, Blender (Blockout), FMOD</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 bg-dark rounded border border-secondary h-100">
+                        <h3 class="text-primary fs-5">Languages</h3>
+                        <p class="mb-0">C++, C#, Blueprints, Python, HTML5/CSS3</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 bg-dark rounded border border-secondary h-100">
+                        <h3 class="text-primary fs-5">Design & Workflow</h3>
+                        <p class="mb-0">Git/GitHub, System Balance, Level Design Grayboxing, Rapid Prototyping</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="my-5">
+            <h2 class="border-bottom border-secondary pb-2 mb-4">About Me</h2>
+            <div class="card bg-dark text-white shadow-lg border border-secondary p-4">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-3 text-center">
+                        <img src="https://picsum.photos/id/64/400/400" alt="Developer Profile Photo" class="img-fluid rounded border border-secondary shadow-sm" id="profilePic">
+                    </div>
+                    <div class="col-md-9">
+                        <h3 class="card-title text-info mb-2">Your Name</h3>
+                        <p class="text-secondary fw-semibold mb-3">Game Designer & Systems Developer</p>
+                        <p class="card-text">I specialize in crafting engaging gameplay mechanics, rapid prototyping, and balanced game systems. With a background in modular level design and software architecture, I focus on building responsive player experiences across both 2D and 3D pipelines.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- BACK TO TOP BUTTON -->
+        <a href="#" id="backToTop"
+            class="btn btn-primary position-fixed bottom-0 end-0 m-4 rounded-circle shadow-lg z-3 d-none align-items-center justify-content-center" aria-label="Back to Top">
+            <span class="fs-4 lh-1">&#10140;</span>
+        </a>
     </main>
     <footer id="contact" class="mt-5">
-
+        <div class="container text-center">
+            <p class="mb-2">Get in touch for game jams, collaborations, or internships!</p>
+            <div class="mb-3">
+                <a href="mailto:me@mydomain.com" class="btn btn-primary btn-sm me-2">Email Me</a>
+                <a href="#" class="btn btn-outline-light btn-sm me-2">GitHub</a>
+                <a href="#" class="btn btn-outline-light btn-sm me-2">itch.io</a>
+                <a href="#" class="btn btn-outline-light btn-sm">LinkedIn</a>
+            </div>
+            <small class="text-secondary">&copy; 2026 Your Name. Built with Bootstrap 5 & Hosted on GitHub
+                Pages.</small>
+        </div>
+        
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
-
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/custom.js"></script>
 </body> 
 </html>
