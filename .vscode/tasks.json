@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open portfolio preview",
+      "command": "${input:portfolio-preview}",
+      "problemMatcher": [],
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "portfolio-preview",
+      "type": "command",
+      "command": "livePreview.start.preview.atFileString",
+      "args": "/index.html"
+    }
+  ]
+}
