@@ -8,20 +8,24 @@
     <title>Lucius Balian | Portfolio</title>
     <!-- Icon for browser tab and favourites -->
     <link rel="icon" href="img/Game_controller_with_wire_Pinhead_icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="css/custom.css" rel="stylesheet">
+    
 
 </head>   
+
 <body class="bg-dark text-light">
     <header>
         <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary fixed-top">
-            <div class="container">
+            <div class="container-fluid">
                 <h1>
                     <a class="navbar-brand fw-bold text-primary" href="#">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" viewBox="0 0 15 15" fill="currentColor">
-                            <path d="M13.1 11.5c-0.6 0.3 -1.4 0.1 -1.8 -0.5l-1.1 -1.4h-5.4l-1.1 1.4c-0.5 0.7 -1.4 0.8 -2.1 0.3c-0.5 -0.4 -0.7 -1 -0.6 -1.5l0.7 -3.7c0.2 -1.2 1.3 -2.1 2.5 -2.1h2.8v-1.5c0 -0.8 0.6 -1.5 1.4 -1.5h3.1c0.3 0 0.5 0.2 0.5 0.5s-0.2 0.5 -0.5 0.5h-3c-0.3 0 -0.5 0.2 -0.5 0.4v0.1v1.5h2.8c1.2 0 2.3 0.9 2.5 2.1l0.7 3.7c0.1 0.7 -0.2 1.4 -0.9 1.7zm-7.1 -5c0 -0.8 -0.7 -1.5 -1.5 -1.5s-1.5 0.7 -1.5 1.5s0.7 1.5 1.5 1.5s1.5 -0.7 1.5 -1.5zm6 0c0 -0.3 -0.2 -0.5 -0.5 -0.5h-0.5v-0.5c0 -0.3 -0.2 -0.5 -0.5 -0.5s-0.5 0.2 -0.5 0.5v0.5h-0.5c-0.3 0 -0.5 0.2 -0.5 0.5s0.2 0.5 0.5 0.5h0.5v0.5c0 0.3 0.2 0.5 0.5 0.5s0.5 -0.2 0.5 -0.5v-0.5h0.5c0.3 0 0.5 -0.2 0.5 -0.5z"/>
-                        </svg> 
-                        Lucius Balian | Portfolio
+                        <img src="img/LB.png" alt="Lucius Balian Logo" width="80">
+                        <span class="brand-title">Lucius Balian | Portfolio</span>
                     </a>
                 </h1>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -30,17 +34,23 @@
                 </button>
                 <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                     <ul class="navbar-nav">
-                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a>
-                            <li class="nav-item dropdown">
+                        <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#projects" role="button" aria-expanded="false">Projects</a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#project-1">Urban Chaos</a></li>
-                                <li><a class="dropdown-item" href="#project-2">UAP Encounter</a></li>
+                                <li><a class="dropdown-item" href="#project-1">Spray District</a></li>
+                                <li><a class="dropdown-item" href="#project-2">Kaiju Defense</a></li>
                             </ul>
                         </li>                        
-                        <li class="nav-item"><a class="nav-link" href="#playable">Playable</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#trailer">Trailer</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#models" role="button" aria-expanded="false">3D Models</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#models">All 3D Models</a></li>
+                                <li><a class="dropdown-item" href="#model-angel">Angel</a></li>
+                                <li><a class="dropdown-item" href="#model-sabito">Sabito Fox Mask</a></li>
+                                <li><a class="dropdown-item" href="#model-cross">Cross Weapon</a></li>
+                                <li><a class="dropdown-item" href="#model-yves-sword">Medieval Sword</a></li>
+                            </ul>
+                        </li>
                         <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                     </ul>
@@ -50,71 +60,6 @@
     </header>
     
     <main class="container">
-        <section id="hero" class="my-5">
-            <div id="heroCarousel" class="carousel slide shadow-lg rounded overflow-hidden border border-secondary"
-                data-bs-ride="carousel">
-                <div class="carousel-inner">
- 
-                    <!-- Slide 1 -->
-                    <div class="carousel-item active">
-                        <figure class="m-0 position-relative">
-                            <img src="https://picsum.photos/id/1067/1920/1080" class="d-block w-100 hero-carousel-img"
-                                alt="Project Neon: Eclipse - Screenshot">
-                            <figcaption
-                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
-                                <h2 class="fw-bold text-info">Urban Chaos</h2>
-                                <p class="lead text-light d-md-block">Lead Systems & Combat Designer — Built in Unreal
-                                    Engine 5.</p>
-                                <a href="#project-1" class="btn btn-info fw-bold me-2">Jump to Details</a>
-                            </figcaption>
-                        </figure>
-                    </div>
- 
-                    <!-- Slide 2 -->
-                    <div class="carousel-item">
-                        <figure class="m-0 position-relative">
-                            <img src="https://picsum.photos/id/1015/1920/1080" class="d-block w-100 hero-carousel-img"
-                                alt="Aetheria: Fragmented - Screenshot">
-                            <figcaption
-                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
-                                <h2 class="fw-bold text-warning">UAP Encounter</h2>
-                                <p class="lead text-light d-md-block">Environmental Level Designer — Built in Unity 3D.
-                                </p>
-                                <a href="#project-2" class="btn btn-warning fw-bold me-2">Jump to Details</a>
-                            </figcaption>
-                        </figure>
-                    </div>
-                     
-                    <!-- Slide 3 -->
-                    <div class="carousel-item">
-                        <figure class="m-0 position-relative">
-                            <img src="https://picsum.photos/id/6/5000/3333" class="d-block w-100 hero-carousel-img"
-                                alt="Developer's desktop photo">
-                            <figcaption
-                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
-                                <h2 class="fw-bold text-danger">Arcade Classic Recreation</h2>
-                                <p class="lead text-light d-md-block">Playable 2D Breakout-type Arcade Game — Built with
-                                    Phaser.</p>
-                                <a href="#playable" class="btn btn-danger fw-bold me-2">Play in Browser</a>
-                            </figcaption>
-                        </figure>
-                    </div>
-
-                </div>
-                <!-- Carousel Controls -->
-                <button class="carousel-control-prev text-light" type="button" data-bs-target="#heroCarousel"
-                    data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-            </div>
-            
-        </section>
-
         <section id="projects" class="my-5">
             <h2 class="border-bottom border-secondary pb-2 mb-4">Featured Projects</h2>
  
@@ -122,107 +67,189 @@
                 <!-- Project 1 -->
                 <div class="col-md-6" id="project-1">
                     <div class="card bg-dark text-white h-100 shadow-sm">
-                        <img src="https://picsum.photos/id/1067/800/450" class="card-img-top" alt="Project 1 Media">
+                        <img class="project-card-image" src="img/SprayDistrict.png" alt="Spray District game artwork">
                         <div class="card-body">
-                            <h3 class="card-title text-info">Urban Chaos</h3>
-                            <p class="card-text text-secondary">Unreal Engine 5 | C++ & Blueprints | Team of 4</p>
-                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed core
-                                combat stamina loop, boss AI behavior trees, and spatial weapon hitboxes.</p>
-                            <ul>
-                                <li>Implemented dynamic enemy scaling system.</li>
-                                <li>Authored full Game Design Document (GDD).</li>
-                            </ul>
+                            <h3 class="card-title text-info">Spray District – Byte Sized</h3>
+                            <p class="card-text text-secondary">Georgian College Year 1</p>
+                            <p class="card-text"><strong>Role:</strong> Programmer</p>
+                            <p class="card-text">Spray District has been taken over by an army of drones controlled by the evil Nabru, who has one goal in mind: remove all colour from the world. Take control of Artemis Urban as he begins the defence of his home against the evil Nabru and restore colour to Spray District!</p>
                         </div>
                         <div class="card-footer bg-transparent border-0 pb-3">
-                            <a href="#" class="btn btn-outline-info btn-sm">GitHub Repo</a>
-                            <a href="#" class="btn btn-outline-light btn-sm">Download GDD (PDF)</a>
+                            <a href="https://derpydude58.itch.io/spraydistrict" class="btn btn-outline-info btn-sm" target="_blank" rel="noopener noreferrer">Play on itch.io</a>
                         </div>
                     </div>
                 </div>
- 
-            
-
                 <!-- Project 2 -->
                 <div class="col-md-6" id="project-2">
                     <div class="card bg-dark text-white h-100 shadow-sm">
-                        <img src="https://picsum.photos/id/1015/800/450" class="card-img-top" alt="Project 2 Media">
+                        <img class="project-card-image" src="img/KaijuDefense.png" alt="Kaiju Defense game artwork">
                         <div class="card-body">
-                            <h3 class="card-title text-warning">UAP Encounter</h3>
-                            <p class="card-text text-secondary">Unity 3D | C# | Solo Project</p>
-                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Built a
-                                3-level atmospheric puzzle platformer focused on light and shadow manipulation
-                                mechanics.</p>
-                            <ul>
-                                <li>Designed level grayboxes and puzzle pacing.</li>
-                                <li>Created custom HLSL shader effects for light orbs.</li>
-                            </ul>
-                        </div>
-                        <div class="card-footer bg-transparent border-0 pb-3">
-                            <a href="#" class="btn btn-outline-warning btn-sm">Post-Mortem</a>
-                            <a href="#" class="btn btn-outline-light btn-sm">Level Layout Specs</a>
+                            <h3 class="card-title text-warning">Kaiju Defense – Equinox Studios</h3>
+                            <p class="card-text text-secondary">Georgian College Year 2</p>
+                            <p class="card-text"><strong>Role:</strong> Programmer/3D Artist</p>
+                            <p class="card-text">Titan Killer is a 3rd person shooter game where players will play as a technologically advanced mech called Valkoyrie. The task is to kill the Kaiju terrorizing the city and bring safety to its inhabitants, and by extension save the world.</p>
                         </div>
                     </div>
                 </div>
             </div>
-
         </section>
 
-        <section id="playable" class="my-5">
-             <h2 class="border-bottom border-secondary pb-2 mb-4">Playable Build</h2>
-            <div class="card bg-dark text-white shadow-lg p-3 border border-secondary">
-                <div class="card-body">
-                    <h3 class="card-title mb-2 text-info">Arcade Classic Recreation</h3>
-                    <p class="card-text text-secondary mb-3">
-                        Open-source version of the classic Breakout arcade hit built with Phaser.
-                    </p>
-                    <!-- Responsive Bootstrap Iframe Wrapper -->
-                    <div class="ratio ratio-4x3 rounded overflow-hidden border border-secondary arcade-bg">
-                        <!-- Mozilla / Phaser 3 Open Source Content Kit Demo -->
-                        <iframe src="https://end3r.github.io/Gamedev-Phaser-Content-Kit/demos/lesson16.html"
-                            title="Phaser Breakout Game Demo" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <section id="models" class="my-5">
+            <h2 class="border-bottom border-secondary pb-2 mb-4">3D Models</h2>
+            <p class="text-secondary mb-4">Character and prop studies inspired by dark fantasy, games, and animation.</p>
 
-        <section id="trailer" class="my-5">
-            <h2 class="border-bottom border-secondary pb-2 mb-4">Gameplay Trailer</h2>
-            <div class="card bg-dark text-white shadow-lg p-3 border border-secondary">
-                <div class="card-body">
-                    <h3 class="card-title mb-2 text-info">Minecraft Parkour Showcase</h3>
-                    <p class="card-text text-secondary mb-3">
-                        Creative Commons gameplay footage demonstration for video embedding workflows.
-                    </p>
-                    <div class="ratio ratio-16x9 rounded overflow-hidden border border-secondary">
-                        <iframe src="https://www.youtube.com/embed/ZCPt78a1eLc" title="Creative Commons Gameplay Demo"
-                            allowfullscreen></iframe>
+            <div class="row g-4">
+                <article class="col-md-6" id="model-angel">
+                    <div class="card bg-dark text-white h-100 shadow-sm">
+                        <img class="model-hero" src="img/HeroRenders/AngelRender.jpg" alt="Main render of the Angel model">
+                        <div class="card-body">
+                            <h3 class="card-title text-info">Angel</h3>
+                            <p class="card-text">A dark-fantasy character based on the seraphim imagery of <em>Castlevania</em>, reimagined as a sculptural 3D model.</p>
+                            <h4 class="h6 text-info mt-4">Model details</h4>
+                            <div id="angel-gallery" class="carousel slide model-gallery" aria-label="Angel model details">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="img/AngelImages/angelref.png" class="d-block w-100 model-detail-image" alt="Angel visual reference">
+                                        <p class="model-slide-caption">Character reference</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/AngelImages/Angel-FullView.png" class="d-block w-100 model-detail-image" alt="Full view of the Angel model">
+                                        <p class="model-slide-caption">Full model view</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/AngelImages/Angel-Wireframe-Front.png" class="d-block w-100 model-detail-image" alt="Front wireframe of the Angel model">
+                                        <p class="model-slide-caption">Front wireframe</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/AngelImages/Angel-Wireframe-Back.png" class="d-block w-100 model-detail-image" alt="Back wireframe of the Angel model">
+                                        <p class="model-slide-caption">Back wireframe</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/AngelImages/Angel-UV-Body.png" class="d-block w-100 model-detail-image" alt="Body UV layout for the Angel model">
+                                        <p class="model-slide-caption">Body UV layout</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/AngelImages/Angel-UV-Wing.png" class="d-block w-100 model-detail-image" alt="Wing UV layout for the Angel model">
+                                        <p class="model-slide-caption">Wing UV layout</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/AngelImages/Angel-UV-Axe.png" class="d-block w-100 model-detail-image" alt="Axe UV layout for the Angel model">
+                                        <p class="model-slide-caption">Axe UV layout</p>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#angel-gallery" data-bs-slide="prev" aria-label="Previous Angel detail">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#angel-gallery" data-bs-slide="next" aria-label="Next Angel detail">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                        </div>
                     </div>
-                </div>
-            </div>
-        </section>
+                </article>
 
-        <section id="skills" class="my-5">
-            <h2 class="border-bottom border-secondary pb-2 mb-4">Technical & Design Skills</h2>
-            <div class="row g-3">
-                <div class="col-md-4">
-                    <div class="p-3 bg-dark rounded border border-secondary h-100">
-                        <h3 class="text-primary fs-5">Engines & Tools</h3>
-                        <p class="mb-0">Unreal Engine 5, Unity 3D, Godot, Blender (Blockout), FMOD</p>
+                <article class="col-md-6" id="model-sabito">
+                    <div class="card bg-dark text-white h-100 shadow-sm">
+                        <img class="model-hero" src="img/HeroRenders/SabitoMaskRender.jpg" alt="Main render of the Sabito fox mask">
+                        <div class="card-body">
+                            <h3 class="card-title text-info">Sabito Fox Mask</h3>
+                            <p class="card-text">A 3D study of Sabito’s fox mask from <em>Demon Slayer</em>, capturing its distinctive shape and markings.</p>
+                            <h4 class="h6 text-info mt-4">Model details</h4>
+                            <div id="sabito-gallery" class="carousel slide model-gallery" aria-label="Sabito fox mask model details">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="img/SabitoImages/SabitoRef.png" class="d-block w-100 model-detail-image" alt="Sabito fox mask visual reference">
+                                        <p class="model-slide-caption">Character reference</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/SabitoImages/Sabito-SideView.png" class="d-block w-100 model-detail-image" alt="Side view of the Sabito fox mask">
+                                        <p class="model-slide-caption">Side view</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/SabitoImages/Sabito-Wireframe-Front.png" class="d-block w-100 model-detail-image" alt="Front wireframe of the Sabito fox mask">
+                                        <p class="model-slide-caption">Front wireframe</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/SabitoImages/Sabito-Wireframe-Side.png" class="d-block w-100 model-detail-image" alt="Side wireframe of the Sabito fox mask">
+                                        <p class="model-slide-caption">Side wireframe</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/SabitoImages/Sabito-UV.png" class="d-block w-100 model-detail-image" alt="UV layout for the Sabito fox mask">
+                                        <p class="model-slide-caption">UV layout</p>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#sabito-gallery" data-bs-slide="prev" aria-label="Previous Sabito mask detail">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#sabito-gallery" data-bs-slide="next" aria-label="Next Sabito mask detail">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-3 bg-dark rounded border border-secondary h-100">
-                        <h3 class="text-primary fs-5">Languages</h3>
-                        <p class="mb-0">C++, C#, Blueprints, Python, HTML5/CSS3</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-3 bg-dark rounded border border-secondary h-100">
-                        <h3 class="text-primary fs-5">Design & Workflow</h3>
-                        <p class="mb-0">Git/GitHub, System Balance, Level Design Grayboxing, Rapid Prototyping</p>
-                    </div>
-                </div>
+                </article>
 
+                <article class="col-md-6" id="model-cross">
+                    <div class="card bg-dark text-white h-100 shadow-sm">
+                        <img class="model-hero" src="img/HeroRenders/CrossRenderNew.jpg" alt="Main render of the Cross weapon">
+                        <div class="card-body">
+                            <h3 class="card-title text-info">Cross Weapon</h3>
+                            <p class="card-text">A bold, gothic weapon concept inspired by the striking prop designs and dark-fantasy atmosphere of <em>Soul Eater</em>.</p>
+                            <h4 class="h6 text-info mt-4">Model details</h4>
+                            <div id="cross-gallery" class="carousel slide model-gallery" aria-label="Cross weapon model details">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="img/CrossImages/Cross-Ref.png" class="d-block w-100 model-detail-image" alt="Cross weapon visual reference">
+                                        <p class="model-slide-caption">Concept reference</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/CrossImages/Cross-Wireframe.png" class="d-block w-100 model-detail-image" alt="Wireframe of the Cross weapon">
+                                        <p class="model-slide-caption">Wireframe</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/CrossImages/Cross-UV.png" class="d-block w-100 model-detail-image" alt="UV layout for the Cross weapon">
+                                        <p class="model-slide-caption">UV layout</p>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#cross-gallery" data-bs-slide="prev" aria-label="Previous Cross weapon detail">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#cross-gallery" data-bs-slide="next" aria-label="Next Cross weapon detail">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6" id="model-yves-sword">
+                    <div class="card bg-dark text-white h-100 shadow-sm">
+                        <img class="model-hero" src="img/HeroRenders/YvesRenderNew.jpg" alt="Main render of the Medieval sword">
+                        <div class="card-body">
+                            <h3 class="card-title text-info">Medieval Sword</h3>
+                            <p class="card-text">A freestyle sword design by me, inspired by dark-fantasy worlds and medieval sources.</p>
+                            <h4 class="h6 text-info mt-4">Model details</h4>
+                            <div id="yves-sword-gallery" class="carousel slide model-gallery" aria-label="Medieval sword model details">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="img/YvesSwordImages/YvesSwordWireframe.png" class="d-block w-100 model-detail-image" alt="Wireframe of the Medieval sword">
+                                        <p class="model-slide-caption">Wireframe</p>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/YvesSwordImages/YvesSwordUV.png" class="d-block w-100 model-detail-image" alt="UV layout for the Medieval sword">
+                                        <p class="model-slide-caption">UV layout</p>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#yves-sword-gallery" data-bs-slide="prev" aria-label="Previous Medieval sword detail">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#yves-sword-gallery" data-bs-slide="next" aria-label="Next Medieval sword detail">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -230,35 +257,54 @@
             <h2 class="border-bottom border-secondary pb-2 mb-4">About Me</h2>
             <div class="card bg-dark text-white shadow-lg border border-secondary p-4">
                 <div class="row g-4 align-items-center">
-                    <div class="col-md-3 text-center">
-                        <img src="https://picsum.photos/id/64/400/400" alt="Developer Profile Photo" class="img-fluid rounded border border-secondary shadow-sm" id="profilePic">
-                    </div>
-                    <div class="col-md-9">
-                        <h3 class="card-title text-info mb-2">Your Name</h3>
-                        <p class="text-secondary fw-semibold mb-3">Game Designer & Systems Developer</p>
-                        <p class="card-text">I specialize in crafting engaging gameplay mechanics, rapid prototyping, and balanced game systems. With a background in modular level design and software architecture, I focus on building responsive player experiences across both 2D and 3D pipelines.
+                    <div class="col-md-12">
+                        <h3 class="card-title text-info mb-2">Aspiring Game Environment Artist</h3>
+                        <p class="text-secondary fw-semibold mb-3">Programmer & 3D Modeler</p>
+                        <p class="card-text">Games have been a big part of my life since I was young. I grew up playing the Wii with my younger brother, and over the years that turned into competitive multiplayer games and single-player RPGs. Whether I’m grinding for a win with friends or getting lost in a story-heavy world, I’ve always loved how games pull you in.</p>
+                        <p class="card-text">That love is what pushed me toward making them. In 2025 I started the game design program at Georgian College, where I got to start building games with a team. In my first year I worked as a programmer on Spray District with Byte Sized, and I’ve since joined Equinox Studios as a programmer and modeler on Kaiju Defense. Splitting my time between code and 3D art showed me what I enjoy most: making the worlds players get to walk through.</p>
+                        <p class="card-text mb-0">Outside of school and studio work, I model and build environments inspired by media I love, like Demon Slayer, Soul Eater, and Castlevania. I’m focused on becoming a game environment artist, specializing in 3D modeling and environment design, and my programming background helps me understand how art fits into a game’s technical side. I’m looking for a team where I can keep learning, bring my technical and artistic skills together, and help make games people love as much as I love playing them.
                         </p>
                     </div>
                 </div>
             </div>
         </section>
+        <section id="contact" class="my-5" aria-labelledby="contactHeading">
+            <h2 id="contactHeading" class="border-bottom border-secondary pb-2 mb-4">Contact</h2>
+            <p class="text-center mb-4">Get in touch with me on Discord or by email.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a class="btn btn-outline-info d-inline-flex align-items-center gap-2" href="https://discord.com/users/412094357626421249" target="_blank" rel="noopener noreferrer">
+                    <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                        <path d="M13.545 2.907a13.2 13.2 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.2 12.2 0 0 0-3.658 0 8 8 0 0 0-.412-.833.05.05 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.04.04 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032q.003.022.021.037a13.3 13.3 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019q.463-.63.818-1.329a.05.05 0 0 0-.01-.059l-.018-.011a9 9 0 0 1-1.248-.595.05.05 0 0 1-.02-.066l.015-.019q.127-.095.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.05.05 0 0 1 .053.007q.121.1.248.195a.05.05 0 0 1-.004.085 8 8 0 0 1-1.249.594.05.05 0 0 0-.03.03.05.05 0 0 0 .003.041c.24.465.515.909.817 1.329a.05.05 0 0 0 .056.019 13.2 13.2 0 0 0 4.001-2.02.05.05 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.03.03 0 0 0-.02-.019m-8.198 7.307c-.789 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612m5.316 0c-.788 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612"/>
+                    </svg>
+                    <span>Discord</span>
+                </a>
+                <button class="btn btn-outline-info" id="copyEmailButton" type="button" data-email="luciusbalianamerica@icloud.com" aria-describedby="contactStatus">Copy Email Address</button>
+            </div>
+            <p id="contactStatus" class="text-center mt-3 mb-2" role="status" aria-live="polite" aria-atomic="true"></p>
+            <p class="text-center text-secondary mb-0">Email: <a href="mailto:luciusbalianamerica@icloud.com">luciusbalianamerica@icloud.com</a></p>
+        </section>
+        <div class="modal fade image-lightbox" id="imageLightbox" tabindex="-1" aria-labelledby="imageLightboxTitle" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen">
+                <div class="modal-content">
+                    <div class="modal-header border-0 image-lightbox-header">
+                        <h2 class="visually-hidden" id="imageLightboxTitle"></h2>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close full-screen image"></button>
+                    </div>
+                    <div class="modal-body d-flex align-items-center justify-content-center p-0">
+                        <img id="imageLightboxImage" class="image-lightbox-image" src="" alt="Expanded model image">
+                    </div>
+                </div>
+            </div>
+        </div>
         <!-- BACK TO TOP BUTTON -->
         <a href="#" id="backToTop"
             class="btn btn-primary position-fixed bottom-0 end-0 m-4 rounded-circle shadow-lg z-3 d-none align-items-center justify-content-center" aria-label="Back to Top">
             <span class="fs-4 lh-1">&#10140;</span>
         </a>
     </main>
-    <footer id="contact" class="mt-5">
+    <footer class="mt-5">
         <div class="container text-center">
-            <p class="mb-2">Get in touch for game jams, collaborations, or internships!</p>
-            <div class="mb-3">
-                <a href="mailto:me@mydomain.com" class="btn btn-primary btn-sm me-2">Email Me</a>
-                <a href="#" class="btn btn-outline-light btn-sm me-2">GitHub</a>
-                <a href="#" class="btn btn-outline-light btn-sm me-2">itch.io</a>
-                <a href="#" class="btn btn-outline-light btn-sm">LinkedIn</a>
-            </div>
-            <small class="text-secondary">&copy; 2026 Your Name. Built with Bootstrap 5 & Hosted on GitHub
-                Pages.</small>
+            <small class="text-secondary">&copy; 2026 Lucius Balian</small>
         </div>
         
     </footer>
